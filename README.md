@@ -56,6 +56,6 @@ numpy · matplotlib · pandas · scipy · tabulate · plotly · numba · seaborn
 ## Authors
 
 - **Ahmed Mossad** — Data Science & AI, Zewail City
-- **Safey Elrahman** — Zewail City
-- **Mostafa Mohamed** — Zewail City
-- **Baher Nader** — Zewail City
+- **Safey Elrahman** — Data Science & AI, Zewail City
+- **Mostafa Mohamed** — Data Science & AI, Zewail City
+- **Baher Nader** — Data Science & AI, Zewail City
