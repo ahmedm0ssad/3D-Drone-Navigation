@@ -53,6 +53,9 @@ This generates a full benchmark table across all algorithms and Q-learning, then
 
 numpy · matplotlib · pandas · scipy · tabulate · plotly · numba · seaborn
 
-## Author
+## Authors
 
-**Ahmed Mossad** — Data Science & AI, Zewail City
+- **Ahmed Mossad** — Data Science & AI, Zewail City
+- **Safey Elrahman** — Zewail City
+- **Mostafa Mohamed** — Zewail City
+- **Baher Nader** — Zewail City
