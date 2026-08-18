@@ -1,5 +1,9 @@
 # 3D Drone Navigation System
 
+[![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)](https://numpy.org/)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat&logo=python&logoColor=white)](https://matplotlib.org/)
+
 A 3D urban drone-navigation simulation that benchmarks classical search, metaheuristic, and **reinforcement-learning** approaches for obstacle-aware pathfinding. Built as part of **Artificial Intelligence (CSAI 301)** at Zewail City.
 
 ## Algorithms
